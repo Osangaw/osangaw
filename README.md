@@ -1,16 +1,20 @@
-## Hi there 👋
+# I'm Your Wisdom
 
-<!--
-**Osangaw/osangaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Software Developer
 
-Here are some ideas to get you started:
+- ✉️ You can contact me at youngboyosanga@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,js,py,vscode,html,react,css,tailwind,mui,supabase,nodejs,express,postgres,mongodb" alt="Tech Stack" />
+</p>
+
+### 🔗 Socials
+
+<p align="left">
+  <a href="https://github.com/Osangaw" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
+  </a>
+  <a href="[https://linkedin.com/in/your-profile](https://www.linkedin.com/in/wisdom-osanga-b89974236?utm_source=share_via&utm_content=profile&utm_medium=member_ios)" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" />
+  </a>
+</p>
