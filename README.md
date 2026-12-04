@@ -1,4 +1,4 @@
-# I'm Your Wisdom
+# I'm Wisdom
 
 ## Software Developer
 
@@ -14,7 +14,7 @@
   <a href="https://github.com/Osangaw" target="_blank">
     <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
   </a>
-  <a href="[https://linkedin.com/in/your-profile](https://www.linkedin.com/in/wisdom-osanga-b89974236?utm_source=share_via&utm_content=profile&utm_medium=member_ios)" target="_blank">
+  <a href="https://www.linkedin.com/in/wisdom-osanga-b89974236" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" />
   </a>
 </p>
